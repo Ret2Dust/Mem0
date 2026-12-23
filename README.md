@@ -1,7 +1,7 @@
-# Astuces
+# Mémo
 
-Mon carnet d'astuces : commandes, snippets et pense-bêtes qui resservent.
+Mes notes et snippets qui resservent.
 
-## Index
+## Commandes
 
-- [Récupérer un token CSRF avec curl](astuces/csrf-token-curl.md)
+- [Récupérer un token CSRF avec curl](commandes/csrf-token-curl.md)
